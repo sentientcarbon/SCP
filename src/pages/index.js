@@ -1,4 +1,5 @@
 import * as React from "react"
+import { withPrefix } from "gatsby"
 import Layout from "../components/layout"
 import Seo from "../components/seo"
 
@@ -6,7 +7,7 @@ const projects = [
   {
     name: "Web test",
     text: "A small static page with a colour-changing button.",
-    href: "https://sentientcarbon.github.io/miniature-couscous/",
+    href: withPrefix("/webtest/"),
   },
 ]
 
